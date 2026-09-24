@@ -41,8 +41,6 @@ public class TestController {
     private static final double DEFAULT_TOP = 2850;
     private static final double DEFAULT_SCALE = 0.37037037037037035;
 
-    // private ArenaService arenaService = null;
-
     public TestController(
             DataService initService,
             DrawerService drawerService,
@@ -160,7 +158,6 @@ public class TestController {
     @GetMapping("/mapjsonBlazing")
     public List<LayerBlazing1> mapJSONBlazing(
             @RequestAttribute("Arena") Arenas arenas,
-            // @Autowired ArenaService arenaService,
             @RequestParam(defaultValue = "0") double x,
             @RequestParam(defaultValue = "0") double y) {
         x /= 100;

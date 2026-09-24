@@ -6,7 +6,6 @@ import org.springframework.context.annotation.Scope;
 import org.springframework.web.context.annotation.RequestScope;
 import org.springframework.web.servlet.handler.MappedInterceptor;
 import com.example.javatest.interceptors.ArenaInterceptor;
-import com.example.javatest.service.ArenaService;
 
 @Configuration
 public class AppConfig {
